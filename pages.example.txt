@@ -1,0 +1,6 @@
+# Service readiness
+Confirm the dashboard shows the latest batch before sending the handover.
+If queue depth > 30, compare recent alerts with the change calendar.
+# Recovery
+Open the synthetic check, then confirm the recovery alert is recorded.
+No credentials or customer data belong in this handover.
